@@ -51,6 +51,10 @@ Help non-technical users get frontend tools into a shared React/Vite monorepo wi
 ## Non-Technical User Communication
 
 - Translate Git and deployment steps into simple status updates: "I created a separate work branch", "I checked the page locally", "This is ready for review".
+- After the user says "help me deploy", continue autonomously through discovery, integration, validation, and handoff. Do not ask the user to provide a numbered third or fourth step.
+- In the final handoff, clearly state where the link, branch, MR/PR description, and deployment notes are located. Include a short chat message the user can send to the reviewer or deployment owner.
+- Do not hardcode a person's name in the public skill. Use placeholders such as `@reviewer` or `@deployment owner` unless the target repository or user explicitly provides the internal reviewer.
+- If a link cannot be produced because deployment requires another owner, say exactly who or what needs to happen next.
 - When blocked by permissions or network access, stop and provide a handoff message the user can send to the repository owner or deployer.
 - Never say production is live unless the deployment platform or repository evidence confirms it.
 

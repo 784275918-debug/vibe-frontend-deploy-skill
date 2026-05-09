@@ -53,6 +53,9 @@ test('user-facing README presents a two-step non-technical workflow', () => {
 
   assert.match(readme, /第一步/)
   assert.match(readme, /第二步/)
+  assert.match(readme, /没有固定的第三步、第四步/)
+  assert.match(readme, /MR\/PR 链接/)
+  assert.match(readme, /群里的审核提醒话术/)
   assert.match(readme, /帮我部署/)
   assert.equal(readme.includes('路径用'), false)
   assert.equal(readme.includes('/my_tool'), false)

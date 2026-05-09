@@ -29,6 +29,7 @@ Keep the wording simple:
 - "I created a separate branch for this work."
 - "I verified the app locally at the configured route."
 - "This is ready for review. After the MR is merged, the deployment owner can publish it through the team's normal deployment flow."
+- "You can send this in the group: `@reviewer I have pushed the branch. Please help review it. Thank you.`"
 
 ## Blocker Message Template
 
