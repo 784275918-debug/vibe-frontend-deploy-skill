@@ -47,3 +47,14 @@ test('public files do not contain internal deployment details', () => {
 
   assert.deepEqual(offenders, [])
 })
+
+test('user-facing README presents a two-step non-technical workflow', () => {
+  const readme = readFileSync(join(repoRoot, 'README.md'), 'utf8')
+
+  assert.match(readme, /第一步/)
+  assert.match(readme, /第二步/)
+  assert.match(readme, /帮我部署/)
+  assert.equal(readme.includes('路径用'), false)
+  assert.equal(readme.includes('/my_tool'), false)
+  assert.equal(readme.includes('/xxx'), false)
+})

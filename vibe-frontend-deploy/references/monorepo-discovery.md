@@ -26,14 +26,16 @@ Use the output to identify:
 - app-level scripts;
 - Vite `base`;
 - route entry file;
-- existing route suffixes.
+- existing public entry paths.
 
 The inspector is read-only. It is safe to run before planning edits.
 
-## Route Suffix Rules
+## Public Entry Path Rules
 
-- Treat the user's requested suffix as the public product path, for example `/my_tool`.
-- Combine it with the target app's configured base path only after reading repository config.
+- Do not make non-technical users provide a path before work can begin.
+- Infer the public product path from the app name and target repository conventions.
+- If several names are plausible, ask a plain-language question such as: "What short English name should appear in the page link?"
+- Combine the chosen product path with the target app's configured base path only after reading repository config.
 - Avoid hardcoding a base path from memory. If `vite.config.*` and router disagree, stop and ask or inspect the app behavior.
 - For existing apps using React Router, add one route and one navigation entry when the app has a home/index page.
 

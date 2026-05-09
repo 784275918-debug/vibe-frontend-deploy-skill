@@ -1,6 +1,6 @@
 ---
 name: vibe-frontend-deploy
-description: Use when a user wants to deploy, publish, integrate, or iterate a frontend app in a shared React/Vite monorepo, especially when they mention a route suffix, internal preview URL, MR/PR handoff, non-technical teammates, Trae, IDE agents, or company deployment.
+description: Use when a user wants to deploy, publish, integrate, or iterate a frontend app in a shared React/Vite monorepo, especially when they mention "help me deploy", an internal preview, MR/PR handoff, non-technical teammates, Trae, IDE agents, or company deployment.
 ---
 
 # Vibe Frontend Deploy
@@ -29,12 +29,13 @@ Help non-technical users get frontend tools into a shared React/Vite monorepo wi
 
 2. **Confirm the user intent**
    - Determine whether this is a new tool, an iteration of an existing tool, or a deployment handoff for already-written code.
-   - Identify the route suffix, expected audience, source project path, and acceptance checks.
+   - Identify the expected audience, source project path, and acceptance checks.
+   - Do not require non-technical users to provide a route suffix up front. Infer it from the app name, existing repository conventions, or previous deployment records; ask in plain language only if multiple names are equally plausible.
    - Ask only for missing information that cannot be discovered from the repository or the user's files.
 
 3. **Plan the integration**
    - Reuse the target app's existing stack, router, layout, authentication wrapper, aliases, and scripts.
-   - For a new frontend tool, add one isolated page/module and one route suffix. Avoid broad refactors.
+   - For a new frontend tool, add one isolated page/module and one public entry path. Avoid broad refactors.
    - For an existing tool, locate the current route/page and make the smallest maintainable change.
 
 4. **Implement safely**
