@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Frontend Deploy"
+  short_description: "Deploy frontend tools into a shared monorepo"
+  default_prompt: "Use $vibe-frontend-deploy to deploy or update this frontend app in our shared monorepo."

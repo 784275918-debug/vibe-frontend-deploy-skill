@@ -1,0 +1,12 @@
+{
+  "name": "fixture-monorepo",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "engines": {
+    "node": ">=16.13.0"
+  }
+}
